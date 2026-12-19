@@ -61,7 +61,7 @@ jobs:
         run: uv sync && make register SR_URL=http://localhost:8081
       - uses: actions/setup-node@v4
         with:
-          node-version: "20"
+          node-version: "22.24.0"
       - run: npm ci
         working-directory: libs
       - run: npm ci
